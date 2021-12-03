@@ -1,0 +1,1 @@
+![](https://www.google.com/search?q=BI+Partners+logo&rlz=1C1CHBD_nlNL952NL952&sxsrf=AOaemvKJuROt_Q32l9ZiYUOpk3NARxLPdg:1638544775995&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiX6cj69sf0AhXHgP0HHYMyD8AQ_AUoAXoECAIQAw&biw=1536&bih=722&dpr=1.25#imgrc=VFxFYqCaODOIlM)Welcome to the images wiki!
